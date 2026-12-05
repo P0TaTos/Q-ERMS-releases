@@ -1,12 +1,12 @@
 {
-  "version": "1.1.6",
+  "version": "1.1.7",
   "min_required_version": "0.7.14",
   "kind": "patch",
-  "patch_url": "https://github.com/P0TaTos/Q-ERMS-releases/releases/download/v1.1.6/ERMS-1.1.6-patch.zip.enc",
-  "sha256": "5b5860e119c752079c59f1f2f0ba92c8966f51cde90e6936aa5874e95fc03eac",
-  "size": 1654355,
-  "notes": "구글 시트 읽기 횟수 절감(창을 안 볼 때 동기화 주기 늘림, 항목 정의 확인 간격 조정)",
+  "patch_url": "https://github.com/P0TaTos/Q-ERMS-releases/releases/download/v1.1.7/ERMS-1.1.7-patch.zip.enc",
+  "sha256": "424338661e468ad0103160da42c7ff1b6f057f11ed6d49a52e1ef2deb9c4bd8e",
+  "size": 1661247,
+  "notes": "권한을 받지 못한 계정에 권한 안내 창 표시",
   "download_url": "",
   "enc": "aesgcm-sym-v1",
-  "published_at": "2026-12-05T15:19:17"
+  "published_at": "2026-12-05T17:45:11"
 }
