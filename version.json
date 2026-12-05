@@ -1,12 +1,12 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "min_required_version": "0.7.14",
   "kind": "patch",
-  "patch_url": "https://github.com/P0TaTos/Q-ERMS-releases/releases/download/v1.1.5/ERMS-1.1.5-patch.zip.enc",
-  "sha256": "8c696c3ba552c26039c514a5d82b082db16f6bc6471d57f6623d2c38a6663fc5",
-  "size": 1647239,
-  "notes": "QR 보기 창의 [재생성]·[인쇄] 버튼을 권한 있는 계정에만 표시",
+  "patch_url": "https://github.com/P0TaTos/Q-ERMS-releases/releases/download/v1.1.6/ERMS-1.1.6-patch.zip.enc",
+  "sha256": "5b5860e119c752079c59f1f2f0ba92c8966f51cde90e6936aa5874e95fc03eac",
+  "size": 1654355,
+  "notes": "구글 시트 읽기 횟수 절감(창을 안 볼 때 동기화 주기 늘림, 항목 정의 확인 간격 조정)",
   "download_url": "",
   "enc": "aesgcm-sym-v1",
-  "published_at": "2026-12-01T11:25:22"
+  "published_at": "2026-12-05T15:19:17"
 }
